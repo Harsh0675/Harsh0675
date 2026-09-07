@@ -1,9 +1,9 @@
 <div align="center">
 
 # Harsh Nagar
-### Software Developer · Full-Stack · AI · Systems
+### Software Developer · Full-Stack · Android · AI · Systems
 
-Building practical software that goes beyond demos — from AI interfaces and developer infrastructure to healthcare and management systems.
+Building practical software across **web, backend, Android, AI, and systems programming** — from polished applications and APIs to offline mobile apps and local AI tooling.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Harsh0675-181717?style=for-the-badge&logo=github)](https://github.com/Harsh0675)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A0A0A?style=for-the-badge&logo=vercel)](https://harsh0675.github.io/Portfolio/)
@@ -14,86 +14,117 @@ Building practical software that goes beyond demos — from AI interfaces and de
 
 ## ⚡ What I Build
 
-I’m focused on **real software engineering**: designing interfaces, APIs, data flows, persistence layers, developer tools, and AI-powered experiences.
+I focus on **hands-on software engineering** and turning ideas into working products.
 
-My projects span **frontend engineering, full-stack applications, AI products, backend systems, databases, Android, and software architecture**.
+My current work spans:
 
-> **Build it. Ship it. Make it useful.**
+- 🌐 Full-stack web applications
+- 📱 Native Android applications
+- 🤖 AI-powered applications and local AI experiments
+- ⚙️ Backend services and REST APIs
+- 🗄️ Database-driven systems
+- 🧩 Developer tools and software utilities
+- 🐳 Containerized and service-oriented applications
+- 💻 Systems programming and C/C++ tooling
+
+> **Build it. Test it. Ship it. Improve it.**
 
 ---
 
-## 🏆 Featured Engineering Projects
-
-These are the projects I’d put in front of a recruiter or engineering team first.
+## 🏆 Featured Projects
 
 ### 🏥 CareFlow — Hospital Management System
 **React · Vite · Express · PostgreSQL · JWT · REST API**
 
 A full-stack hospital operations platform covering patients, doctors, appointments, pharmacy, laboratory workflows, rooms/beds, billing, and medical records.
 
-**Why it matters:** demonstrates business-domain modeling, frontend architecture, REST APIs, authentication, persistence, and a multi-module application rather than a single-page demo.
-
 → [View repository](https://github.com/Harsh0675/Hospital-Management-System)
-
----
 
 ### ⚙️ CodeForge — Online Code Runner
 **React · TypeScript · Monaco Editor · FastAPI · Redis · Docker · PostgreSQL**
 
-A systems-oriented online compiler and code execution platform designed around isolated language runners, queued jobs, resource limits, and a multi-service Docker environment.
-
-**Why it matters:** demonstrates distributed application thinking, containers, asynchronous workloads, developer tooling, backend APIs, and infrastructure design.
+A systems-oriented online compiler and code execution platform built around APIs, isolated execution, queued workloads, containers, and database-backed services.
 
 → [View repository](https://github.com/Harsh0675/codeforge-full)
 
----
-
 ### ✦ AI Chat Studio
-**React · TypeScript · Vite · Tailwind · TanStack Query · Radix UI**
+**React · TypeScript · Vite · Tailwind CSS · TanStack Query · Radix UI**
 
-A polished AI chat product interface with conversations, model-oriented interaction patterns, settings, persistence, prompt flows, responsive UX, and a provider-ready API boundary.
-
-**Why it matters:** demonstrates modern TypeScript/React architecture, product UX, state management, component systems, and AI integration design.
+A modern AI chat interface focused on conversations, model interaction, settings, persistence, responsive UX, and provider-ready architecture.
 
 → [View repository](https://github.com/Harsh0675/ai-chat-studio)
 
----
+### 🇮🇳 IST Clock
+**Kotlin · Jetpack Compose · Material 3 · Gradle · Android**
+
+A lightweight offline-first Android application dedicated to India Standard Time, with themes, 12/24-hour formats, seconds controls, saved preferences, and quick copy.
+
+→ [View repository](https://github.com/Harsh0675/ist-clock)
+
+### 🧠 HARSH-AI
+**C/C++ · llama.cpp · GGUF · Local AI · Termux**
+
+A local AI project exploring lightweight on-device language-model execution and development workflows without relying on cloud inference.
+
+→ [View repository](https://github.com/Harsh0675/HARSH-AI)
 
 ### 📊 Project Hub
 **Node.js · Express · PostgreSQL · REST API · JavaScript**
 
-A project management dashboard backed by a REST API with search, statistics, CRUD workflows, health monitoring, PostgreSQL persistence, and a JSON fallback for lightweight local development.
-
-**Why it matters:** demonstrates full-stack data flow, API design, database persistence, deployment thinking, and graceful infrastructure fallback.
+A project-management dashboard with CRUD workflows, search, statistics, health monitoring, PostgreSQL persistence, and lightweight local development support.
 
 → [View repository](https://github.com/Harsh0675/project-hub)
 
 ---
 
-### 🔎 Nova Search
-**JavaScript · Express · Brave Search API · Web/Image/Video/News/Places Search**
+## 🛠️ Tech Stack
 
-A search-engine-style application combining a responsive browser interface with a Node.js backend and optional live search provider integration while keeping API credentials server-side.
+### Languages
 
-**Why it matters:** demonstrates API integration, backend proxy design, search UX, multiple result types, security boundaries, and deployment architecture.
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-→ [View repository](https://github.com/Harsh0675/nova-search)
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Monaco](https://img.shields.io/badge/Monaco_Editor-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+### Backend & APIs
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square)
+
+### Data & Infrastructure
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+### Android & Systems
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
+![Termux](https://img.shields.io/badge/Termux-000000?style=flat-square&logo=termux&logoColor=white)
+
+### AI
+
+**Local AI · LLM applications · llama.cpp · GGUF · AI APIs · AI product interfaces**
 
 ---
 
-## 🧠 Engineering Focus
-
-```text
-Frontend        React · TypeScript · JavaScript · HTML/CSS · Vite · Tailwind
-Backend         Node.js · Express · FastAPI · REST APIs
-Data            PostgreSQL · Redis · JSON persistence
-AI              AI product interfaces · API integration · provider-ready architecture
-Systems         Docker · containers · queues · service-oriented architecture
-Mobile          Android · Kotlin · Gradle
-Deployment      GitHub Pages · Render · Docker-based environments
-```
-
-## 🧩 How I Approach Projects
+## 🧩 Engineering Approach
 
 ```text
 Problem
@@ -106,30 +137,33 @@ Data + Persistence
   ↓
 Security + Reliability
   ↓
-Deployment
+Testing
+  ↓
+Build + Deployment
   ↓
 Documentation
 ```
 
-I care about projects being **understandable, usable, deployable, and maintainable** — not just visually impressive.
+I care about software being **usable, understandable, deployable, maintainable, and practical** — not just visually impressive.
 
 ---
 
-## 📌 Portfolio
+## 🚀 Current Direction
+
+- Building stronger **native Android applications with Kotlin + Jetpack Compose**
+- Developing **full-stack applications and backend APIs**
+- Exploring **local AI and on-device development**
+- Working with **C/C++ systems and AI tooling**
+- Improving **Docker, CI/CD, testing, and deployment workflows**
+- Building projects that can move from **idea → implementation → APK/web app → deployment**
+
+---
+
+## 📌 Connect
 
 🌐 **Portfolio:** https://harsh0675.github.io/Portfolio/
 
 🐙 **GitHub:** https://github.com/Harsh0675
-
----
-
-## 🚀 Currently Building Toward
-
-- Production-quality full-stack applications
-- AI-powered developer and productivity tools
-- Backend/API architecture and database-driven systems
-- Containerized and service-oriented applications
-- Stronger testing, CI/CD, observability, and deployment practices
 
 ---
 
@@ -138,6 +172,6 @@ I care about projects being **understandable, usable, deployable, and maintainab
 ### Software is more than code.
 ### It's architecture, product thinking, reliability, and execution.
 
-⭐ Explore the repositories below to see the work.
+⭐ Explore my repositories to see what I'm building.
 
 </div>
