@@ -34,9 +34,9 @@ My current work spans:
 ## 🏆 Featured Projects
 
 ### 🏥 CareFlow — Hospital Management System
-**React · Vite · Express · PostgreSQL · JWT · REST API**
+**React · Vite · Express · PostgreSQL schema**
 
-A full-stack hospital operations platform covering patients, doctors, appointments, pharmacy, laboratory workflows, rooms/beds, billing, and medical records.
+A hospital administration prototype: a React dashboard with patient, appointment and doctor tables on sample data, a small Express API with in-memory storage, and a PostgreSQL schema. Connecting them, real authentication and the remaining modules are on the roadmap.
 
 → [View repository](https://github.com/Harsh0675/Hospital-Management-System)
 
