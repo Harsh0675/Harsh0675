@@ -41,9 +41,9 @@ A hospital administration prototype: a React dashboard with patient, appointment
 → [View repository](https://github.com/Harsh0675/Hospital-Management-System)
 
 ### ⚙️ CodeForge — Online Code Runner
-**React · TypeScript · Monaco Editor · FastAPI · Redis · Docker · PostgreSQL**
+**React · TypeScript · Monaco Editor · FastAPI · Redis · Docker**
 
-A systems-oriented online compiler and code execution platform built around APIs, isolated execution, queued workloads, containers, and database-backed services.
+A systems-oriented online compiler and code execution platform built around APIs, isolated execution, queued workloads and containers.
 
 → [View repository](https://github.com/Harsh0675/codeforge-full)
 
