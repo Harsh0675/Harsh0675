@@ -1,177 +1,60 @@
 <div align="center">
 
 # Harsh Nagar
-### Software Developer · Full-Stack · Android · AI · Systems
 
-Building practical software across **web, backend, Android, AI, and systems programming** — from polished applications and APIs to offline mobile apps and local AI tooling.
+### Software developer: web, AI, games and systems
 
-[![GitHub](https://img.shields.io/badge/GitHub-Harsh0675-181717?style=for-the-badge&logo=github)](https://github.com/Harsh0675)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A0A0A?style=for-the-badge&logo=vercel)](https://harsh0675.github.io/Portfolio/)
+I build working software and put it online, from a bilingual AI chatbot to a tiny operating system.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A0A0A?style=for-the-badge)](https://harsh0675.github.io/Portfolio/)
 
 </div>
 
 ---
 
-## ⚡ What I Build
+## Featured projects
 
-I focus on **hands-on software engineering** and turning ideas into working products.
+### 🤖 [AI FAQ Chatbot (RAG)](https://github.com/Harsh0675/AI-Powered-FAQ-Chatbot-RAG)
 
-My current work spans:
+Answers questions about MPOnline services from approved documents only, shows the source, and understands English and Hindi. In testing on 19 held-out questions, hybrid search raised correct behaviour from 47% to 79%. A student project for an MPOnline internship, not an official service.
 
-- 🌐 Full-stack web applications
-- 📱 Native Android applications
-- 🤖 AI-powered applications and local AI experiments
-- ⚙️ Backend services and REST APIs
-- 🗄️ Database-driven systems
-- 🧩 Developer tools and software utilities
-- 🐳 Containerized and service-oriented applications
-- 💻 Systems programming and C/C++ tooling
+`Python` `FastAPI` `React` `PostgreSQL` · **[Live demo](https://mponline-faq-chatbot.onrender.com)**
 
-> **Build it. Test it. Ship it. Improve it.**
+### 🛺 [Bhopal Auto Wala](https://github.com/Harsh0675/bhopal-auto-wala)
 
----
+A 3D browser game: drive an auto-rickshaw through a stylised Bhopal, with fares, fuel, weather and a day-night cycle. The art is drawn in code and the sound is synthesised.
 
-## 🏆 Featured Projects
+`JavaScript` `Three.js` `Web Audio` · **[Play](https://bhopal-auto-wala.vercel.app)**
 
-### 🏥 CareFlow — Hospital Management System
-**React · Vite · Express · PostgreSQL schema**
+### 🏫 [School Management System](https://github.com/Harsh0675/School-Management-System-)
 
-A hospital administration prototype: a React dashboard with patient, appointment and doctor tables on sample data, a small Express API with in-memory storage, and a PostgreSQL schema. Connecting them, real authentication and the remaining modules are on the roadmap.
+Attendance, marks, fees and notices. Runs as a browser demo, and supports real logins, role-based access and a shared database through Supabase.
 
-→ [View repository](https://github.com/Harsh0675/Hospital-Management-System)
+`React` `TypeScript` `Supabase` · **[Live demo](https://harsh0675.github.io/School-Management-System-/)**
 
-### ⚙️ CodeForge — Online Code Runner
-**React · TypeScript · Monaco Editor · FastAPI · Redis · Docker**
+### 💻 [NanhaOS](https://github.com/Harsh0675/NanhaOS)
 
-A systems-oriented online compiler and code execution platform built around APIs, isolated execution, queued workloads and containers.
+A tiny operating system for learning, with its own shell and calculator. It runs in QEMU and has an automated boot test.
 
-→ [View repository](https://github.com/Harsh0675/codeforge-full)
+`C` `Assembly` `QEMU`
 
-### ✦ AI Chat Studio
-**React · TypeScript · Vite · Tailwind CSS · TanStack Query · Radix UI**
+### ⚙️ [CodeForge](https://github.com/Harsh0675/codeforge-full)
 
-A modern AI chat interface focused on conversations, model interaction, settings, persistence, responsive UX, and provider-ready architecture.
+A code runner that executes programs in disposable Docker containers through a job queue. Built to run locally and to learn about sandboxing.
 
-→ [View repository](https://github.com/Harsh0675/ai-chat-studio)
-
-### 🇮🇳 IST Clock
-**Kotlin · Jetpack Compose · Material 3 · Gradle · Android**
-
-A lightweight offline-first Android application dedicated to India Standard Time, with themes, 12/24-hour formats, seconds controls, saved preferences, and quick copy.
-
-→ [View repository](https://github.com/Harsh0675/ist-clock)
-
-### 🧠 HARSH-AI
-**C/C++ · llama.cpp · GGUF · Local AI · Termux**
-
-A local AI project exploring lightweight on-device language-model execution and development workflows without relying on cloud inference.
-
-→ [View repository](https://github.com/Harsh0675/HARSH-AI)
-
-### 📊 Project Hub
-**Node.js · Express · PostgreSQL · REST API · JavaScript**
-
-A project-management dashboard with CRUD workflows, search, statistics, health monitoring, PostgreSQL persistence, and lightweight local development support.
-
-→ [View repository](https://github.com/Harsh0675/project-hub)
+`React` `TypeScript` `FastAPI` `Redis` `Docker`
 
 ---
 
-## 🛠️ Tech Stack
+## Tech
 
-### Languages
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-### Frontend
-
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Monaco](https://img.shields.io/badge/Monaco_Editor-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-### Backend & APIs
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square)
-
-### Data & Infrastructure
-
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-### Android & Systems
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
-![Termux](https://img.shields.io/badge/Termux-000000?style=flat-square&logo=termux&logoColor=white)
-
-### AI
-
-**Local AI · LLM applications · llama.cpp · GGUF · AI APIs · AI product interfaces**
-
----
-
-## 🧩 Engineering Approach
-
-```text
-Problem
-  ↓
-Product / System Design
-  ↓
-Frontend + API Architecture
-  ↓
-Data + Persistence
-  ↓
-Security + Reliability
-  ↓
-Testing
-  ↓
-Build + Deployment
-  ↓
-Documentation
-```
-
-I care about software being **usable, understandable, deployable, maintainable, and practical** — not just visually impressive.
-
----
-
-## 🚀 Current Direction
-
-- Building stronger **native Android applications with Kotlin + Jetpack Compose**
-- Developing **full-stack applications and backend APIs**
-- Exploring **local AI and on-device development**
-- Working with **C/C++ systems and AI tooling**
-- Improving **Docker, CI/CD, testing, and deployment workflows**
-- Building projects that can move from **idea → implementation → APK/web app → deployment**
-
----
-
-## 📌 Connect
-
-🌐 **Portfolio:** https://harsh0675.github.io/Portfolio/
-
-🐙 **GitHub:** https://github.com/Harsh0675
-
----
-
-<div align="center">
-
-### Software is more than code.
-### It's architecture, product thinking, reliability, and execution.
-
-⭐ Explore my repositories to see what I'm building.
-
-</div>
