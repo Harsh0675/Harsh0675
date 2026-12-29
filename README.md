@@ -6,7 +6,7 @@
 
 I build working software and put it online, from a bilingual AI chatbot to a tiny operating system.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A0A0A?style=for-the-badge)](https://harsh0675.github.io/Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A0A0A?style=for-the-badge)](https://harshnagar.me/)
 
 </div>
 
